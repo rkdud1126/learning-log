@@ -15,4 +15,4 @@
 - [온디바이스 AI](notes/on-device-ai.md)
 - [훈련 데이터와 테스트 데이터](notes/train-test.md)
 - [Moderating by the Rules](papers/moderating-by-the-rules.md)
-- [연구실 수상 기록](papers/lab-awards.md)
+- [논문 읽는 방법](papers/how-to-read-papers.md)
