@@ -11,3 +11,7 @@
 - [HiGraph](papers/higraph.md)
 - [Whisper로 L2-ARCTIC 돌려보기](experiments/whisper-l2arctic.md)
 - [프로젝트](projects/README.md)
+- [ASR과 TTS](notes/asr-tts.md)
+- [온디바이스 AI](notes/on-device-ai.md)
+- [훈련 데이터와 테스트 데이터](notes/train-test.md)
+- [Moderating by the Rules](papers/moderating-by-the-rules.md)
